@@ -1,6 +1,6 @@
 {
-  "ultima_atualizacao": "2026-12-03T11:23:09.369769+00:00",
-  "total_mencoes": 318,
+  "ultima_atualizacao": "2026-12-04T17:53:39.436719+00:00",
+  "total_mencoes": 322,
   "mencoes": [
     {
       "Hash_ID": "52a747de7ab6fcb3b1b1a61b51724f78",
@@ -601,6 +601,46 @@
       "Portal": "jusbrasil.com.br",
       "Titulo": "Menção identificada na busca web",
       "Link": "https://www.jusbrasil.com.br/diarios/71391259/dou-secao-2-05-06-2014-pg-19"
+    },
+    {
+      "Hash_ID": "aa06c3d22c0971a4ea2bcb5fe6ac2ca6",
+      "Data_Coleta": "2026-12-04 17:53:35",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Yuri Lucas Carius de Moura Almeida — dep. estadual RJ 2026 - www.plural.jor.br",
+      "Link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wMlVlaDIxcDV4YWJIeXRicnRzWTFwMGt0bkxkZ1lvOURnYjdkZWFhZDdEWGRza3lQZjU1Sm9jNEVHRjJ0bVNVLUZQWURKaWxaek9IQWRFLXdYanVrTnp2bW9vQXQxcldTYWpZQnFR?oc=5"
+    },
+    {
+      "Hash_ID": "0e97dfa8408b8727b183e24e559cb951",
+      "Data_Coleta": "2026-12-04 17:53:35",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Vídeo: Jornalista político avalia que desgaste de Bruno Reis pode comprometer sucessão em 2028 - Farol da Bahia",
+      "Link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdEVNOE15d0c2dlVhTnlUd3JNaXdldDNaal9ib0pQYlBwZlJOaWpjUTVjMXUzbEQ2bE5zOHN4VWJacXFSVVFwYkU1REw3TWFjZDZfcU5jRjRQNjZ5Yy1hY3NaUm5zUkMtT2k0amRFV2MwWmt0TmpvTzRiLVlJeW56M3VKWldLQy02WG9JUWh3MVlVTlBrdm4wbjRRX25rTXlMdWx0ZThVV0dGZXA0S3hfRUd2TlFzQTNDSWV3TUVXXzd0eXg2bm53dnZMV3Q5UQ?oc=5"
+    },
+    {
+      "Hash_ID": "1cacfc7f030d5ae7e2ac47ecf411a1ec",
+      "Data_Coleta": "2026-12-04 17:53:35",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Hingo Hammes eleito prefeito de Petrópolis - O Diário de Teresópolis",
+      "Link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX3FES3U4YTFjdGk3QVhTMm5BVDJwaU4yWWNGQl9RLVNoUWxGN2w0cjE5ZUREVkVFU3oyc1Z6UURweW1fU2hNc2lMQjV0VXczMGR1Vkg0VVFvYktwNkl1bjRuSGRPMWtmNzFWblVJdWs5dU5NZXV1QUxRTF9sSS1pWlZpZXF0NWh3TVo3S01sTWktRzUyVUZiZjN1NzAwU2RmLVE?oc=5"
+    },
+    {
+      "Hash_ID": "d3ab794d643bbe78d7313f4bbd402865",
+      "Data_Coleta": "2026-12-04 17:53:35",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Diretores de Comunicação e RH da AL-MA são representados por improbidade administrativa - Atual7",
+      "Link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNlp1ZXFpenRWMlVYMk10UGtub0ticWZCblVoaGNVaG42aDR2dHplMVFmOFh5VG01by1TN0F4OEpOZ1VsVzBwTjhzWGltZURNaTNXOVk0Si1obDNQSHFZLUdhcHdPVTJtV1lteGx4RGNSZmh5ejlVaFFROVk1RWsySTlucFBUUWIxelFaZ241X0dLZkM1ZmxJdjhaQThBSHBMdl9wNktxMFpuM0NNQXZZS1M3M01nS0Q1U2c?oc=5"
     },
     {
       "Hash_ID": "72ae365590e1ae6601de7825ef1bf4ae",
