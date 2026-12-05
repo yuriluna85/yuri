@@ -1,17 +1,7 @@
 {
-  "ultima_atualizacao": "2026-12-04T17:53:39.436719+00:00",
+  "ultima_atualizacao": "2026-12-05T17:54:30.267168+00:00",
   "total_mencoes": 322,
   "mencoes": [
-    {
-      "Hash_ID": "52a747de7ab6fcb3b1b1a61b51724f78",
-      "Data_Coleta": "Wed, 27 Aug 2025 07:00:00 GMT",
-      "Ano": "2025",
-      "Pessoa": "Yuri Almeida",
-      "Fonte": "Google News RSS",
-      "Portal": "news.google.com",
-      "Titulo": "Polícia investiga morte de jovem atropelado na BR-116, em Caxias do Sul - Leouve",
-      "Link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb2xWOUpJczhkb2xNNG13dW03eTN4YTN6WWViVHljNjJObk8zZ3RFbzQ3T19DbE96cFNFREFpd0gyUW9WM0c4dTRmWnU2SkdxZmV2a2VQM256Smc4MWRsMWgzQ1VoMlpaZlQ0LXVvVk5lMExjbjFDLW5jWTdVMjJNTmRnYy1DUnFFWGJpZHlncm1sM0NMQzhXQnFwdGFoc3FuVmxLN1RZZ3MxaXlYSjhZcVVn?oc=5"
-    },
     {
       "Hash_ID": "a586031aa55c085381b86c7097143550",
       "Data_Coleta": "Wed, 25 Sep 2024 03:10:23 GMT",
@@ -43,16 +33,6 @@
       "Link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUFYTzRnSklvR2Q2QXZZdmd3emxrV0MyUXplamNjdUJFcjN3d1YzMGVFLXl4dkQtbUk0di1NSHd1UTFVZGpuTVllOGp0aHBoQjhrMTRzS0I3WndfVFRtTnpxNmg5c01qX2JMRWJGdnZGeGg5QTM2YnVjUmItZEwxNk5Mb3pXY3hhQ1pxUk5VQTNFZ2dpVXRIRkt6NzJVbm1BZHBmaEFtbnZ6QVc0?oc=5"
     },
     {
-      "Hash_ID": "c66fd97cb11cd51302a7fab51945a353",
-      "Data_Coleta": "Wed, 05 Dec 2018 08:00:00 GMT",
-      "Ano": "2018",
-      "Pessoa": "Yuri Almeida",
-      "Fonte": "Google News RSS",
-      "Portal": "news.google.com",
-      "Titulo": "Polícia apreende 130 kg de maconha dentro de guarda-roupas, em João Pessoa - G1",
-      "Link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQXzgxZjdjZEdXNEdDak9WVXJaOW1rVk1qV1NXem5HYXZyN2pfUk9SRXVtT0loNjBEWTJYZU9HYm9PeVE1SU4xMHJtUENQWWpTdmdRVDJod2lQMEoyR1J2VU12LWxDV0RPWGE5Ny1qWTg2aXowaGNnei15b3lwTlhUM1hxUDFZX29ERU1ZaVlwdW9jbWs0c2kyb0N1WGZFTnNzM2hWUjdONGlrbVVQUFZPVGxjN21yS1p5SDZwdmM3bm14M2VlYjdxdjJn0gHYAUFVX3lxTE9DTWswam10ejFPdm1uZmN5ZTZ3UGVXWkpWSjcxRkRNd1VBdnJGSnJDQi0xdUlKRFNISGlqX3FYcHNzOUJEdms1MEJfQ0FJZmxrZVVwTm9nM1BfZlBrMFlEZXA0MlRKY3EwZUVvclA0LU1TSUtLTmVhVkplVkMyNkxjdEItN3EwNGxIalN5Wk41STEzMnF0bnpVZzVuRFlSZlVwN3dOZ3BmOFJWeFR1dEh3dmdLRVlOemZfYzBnRElQaGY2cHhnUnUxa3NIc1J6eXNDZ3QxWk9OVw?oc=5"
-    },
-    {
       "Hash_ID": "55fd0da30e694eb2840adb018212b27b",
       "Data_Coleta": "Wed, 02 Dec 2015 08:00:00 GMT",
       "Ano": "2015",
@@ -71,26 +51,6 @@
       "Portal": "news.google.com",
       "Titulo": "Major RD e Xamã se unem em \"Só Rock 2\" - Rota Cult",
       "Link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LZ3F3NkRZZjlqTVB1N2Q5anlsRkJaWGJ0S3JVTjhlUUw4T0RXMnpwQUhXMjN2N1VZS0xMWTJzZ0daX1JtUXBYWi1Hc2VVRXBoMmZqd0RSV2NsUE01c29kMWt0Z3oyUl92NjkyZ1p0VXZNRzJrenV3Sg?oc=5"
-    },
-    {
-      "Hash_ID": "bcdb5f20e287d056c3885ea556c057f7",
-      "Data_Coleta": "Tue, 25 Mar 2025 07:00:00 GMT",
-      "Ano": "2025",
-      "Pessoa": "Yuri Almeida",
-      "Fonte": "Google News RSS",
-      "Portal": "news.google.com",
-      "Titulo": "Em evento de integração, Semsa Manaus destaca carreira e valorização do servidor - Prefeitura de Manaus",
-      "Link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPalJob2FYaDFDamM5N2drMlVnczEtcFlXMVF6Mm95UFFYY3J3cW5wRWlQLUFWVy1rV0lodXJ0YmExaXhyRHpxZ3N2OGJiS3lVQTU3MkNuOXZSNUJBMl9BTXllbTJRTWJqa3o3b3BWZ3FScUZWeWRTV01aOVFQd3BSMEpqcHhtSFNNdUNjZGppVUVFdm5VenJFSERoSlBZLVJLeEY0X1Q0emN1Z3M5NmFTaVpfamRWUQ?oc=5"
-    },
-    {
-      "Hash_ID": "1e77affd63579bbcd903b90a8dffd954",
-      "Data_Coleta": "Tue, 24 Jul 2018 07:00:00 GMT",
-      "Ano": "2018",
-      "Pessoa": "Yuri Almeida",
-      "Fonte": "Google News RSS",
-      "Portal": "news.google.com",
-      "Titulo": "Três corpos são encontrados carbonizados dentro de carro na zona rural de Itabuna, sul da Bahia - G1",
-      "Link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRFhtYjNlWklqUU1KNk1JTnk4azJKalNxbGo3VHItX0c1S3dRc3JZVW14YTMxWmxBMkxhc2VxM21LNXFBelRsNFJSNkM2Sm9QV3BKT2pHUmlLYnF4UmJwZWdETW5RSkhXWGNTZFd0QmZSOC16Tk5tNTdzU1pRMGJiUzJJUFU0eGdvN3ppSEJJbWRZT2dwdjZ6Tm44Y0Vtdm1TbFNqWG1tbVRDQTZTc0pvN2JncVdMLVVGWmRFZllrX1ZTTmhvLTUwRm84RGZkSDFSRVNZMmFPWHlKVURkaFlZWERicw?oc=5"
     },
     {
       "Hash_ID": "15edb0ea3884e2b4193db043f92a75d7",
@@ -113,16 +73,6 @@
       "Link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQVhCSE5RYUZ5WDhjdzk3azBXcS0zV1pMWGNpdXUzb2NPLWppRkRUaTBmUEg3Wmp5S09XbC1qRjBMWWpoMGF0NVJDT1c0Z084WE1CdDdKV2hXSWdLNTZvVGk1V0JRMGE3WmVDZi1KejZHZ09xd0pvVWstd0lSNmQyeFk0NEtSekVJSXJJbFlPRG5CSFdDMnc?oc=5"
     },
     {
-      "Hash_ID": "e9219854a37dd12625aea6994db39908",
-      "Data_Coleta": "Tue, 10 Jun 2025 07:00:00 GMT",
-      "Ano": "2025",
-      "Pessoa": "Yuri Almeida",
-      "Fonte": "Google News RSS",
-      "Portal": "news.google.com",
-      "Titulo": "Brandão decide ficar no governo e apoiar Orleans; Senado deve ficar com Weverton e Fufuca - atual7.com",
-      "Link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM2hacW9MR2dPclR3ZkRoM1lUZXp0TFJDVWFZV3ZVd0RZWlU0TTNKRDJHZnUwNlJuN1loS0lwaURQVUhicWN5eEJzNEZPUWRDZ1A3dVlmdzExOU9jYlBHMGt5TEM0dDhYMW80eHZxdTV0Yk9ieGdWekNYMWdVMUVvS3dOSF9uMGFlcFM1bWU0eWo0TEJmY3E0Wi1CWVZaN3ptSHM3WnRSNVlPWmhtTEs0MGg4X1BNcldTZFVv?oc=5"
-    },
-    {
       "Hash_ID": "26209db53a299ee6ee2b8220f959a7fc",
       "Data_Coleta": "Tue, 08 Oct 2024 07:00:00 GMT",
       "Ano": "2024",
@@ -131,26 +81,6 @@
       "Portal": "news.google.com",
       "Titulo": "Ministério de Anielle Franco demite secretário por aproximação com Silvio Almeida - CNN Brasil",
       "Link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYk9IWi1GNE1oMy1iZUZ3NUxYNkpBc3Z0MTVBa2VFa1pSWEIxT29seEJSOTVYOHAzRjVINkNEa011Y2FScmdKRXdKVmhjSmtnazM0eGg2UVFuc1BkTmNiNF94MkhaUUl4ZzdwRXNFcTM2ME82TlY2YnNybHRmX2dNdEdpdjNJdnRIdUlCNkJIYkZ5QldFajVoTEFiY0pxakRHVEptMnhaWEJGMFlqS2NiMFpYWmZMNjJaX2w1bEg5YXlnZ3NrNDE4aFcyYTVSNFdYZHVyU1RJWGFmZ2RO?oc=5"
-    },
-    {
-      "Hash_ID": "4156ce5051b5cc1aba3c94a67d855556",
-      "Data_Coleta": "Tue, 08 Jul 2025 07:00:00 GMT",
-      "Ano": "2025",
-      "Pessoa": "Yuri Almeida",
-      "Fonte": "Google News RSS",
-      "Portal": "news.google.com",
-      "Titulo": "Memes ganham espaço no marketing político - Terra",
-      "Link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmg3SzFHcGNrOE1TRDBJc2VlWEpZRy1qQ2MxTzl5QURsY0JSWGNUcVlNTWE3T21Vd18xMUZ5RHJPQlJMaDNLQnJIVmZLZGZCOGxQWXNoLUxQekZVY3pzV1pLS250TlpkVDhOMlkxdmFDTHIzWFN6T296UndDNV9QMU1zNlJaZ01scWZ5NVB5dktSRldtWTZ4UktRV3lXYndYVHU2OTZHYXl4TU9ZZU90VU5WUlJBaW9GRTEwZUZn?oc=5"
-    },
-    {
-      "Hash_ID": "5ad1e5dbff48e46b6d71b1b25b99b97d",
-      "Data_Coleta": "Tue, 08 Jul 2025 07:00:00 GMT",
-      "Ano": "2025",
-      "Pessoa": "Yuri Almeida",
-      "Fonte": "Google News RSS",
-      "Portal": "news.google.com",
-      "Titulo": "Me poupem! - Portal Diário do Aço",
-      "Link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqNExWbU1YcGtrdkxEQ3ZBcHNWb2U4R0pxb3g3UXJyWnFjSzV5a2dUWjNHNmdxbjZ3NFlKN0c5M2NrdF9KRjJsMUZLaGNKWWJSc2RycFN3akVKT3ROVXF2dC1n?oc=5"
     },
     {
       "Hash_ID": "3f404b9c8a8a4de9de8c8adfab1d734a",
@@ -213,26 +143,6 @@
       "Link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWWw0SGRROGZvZFgyb2N3Z05jNmNtX1k2VjZSdnNNRHk0aVJrNG5XWDdENDBEVWNPNEdHYnJXNWFTUHhqR2lFcEUwZTRWUEdoWmFhQkkyNmFZVkJjN2hIY2IzenRqaDkxdHhVWk1VWWFaVG9MQ2ZPcENXeFBFN1JNUFAwaFZxR3FTdVM2LWkwSzBkWjExM2RiUXhqZWFpZUJUbWpDck5ONm5JdFFHNkJkT2ptaklKbExDOTRQbDloQ3ZTVnFmemE40gHMAUFVX3lxTE5TRlQ4YW1mRnJqaDBRMkpIRDdnM3U4VEU2LXVGNUxzbUtqTGxmVGFScTlvTHc3OUotRUJiV2RoaTd1RFVpTjhpd2E5czJFNmFxZC1UOGktWTAyLWlENzBEY3p1Q29lVV9mbmlkeUZNbUdvcFFnNUNsV3ZleGlTLTR4UVpQVHBnZUoxblpaU3pxclQ5WEw2NHZHY1E0SEV3eHMyTjRLNjBtQWFCMGI2MkVUUUd4c2pmSlJubjFMcmxGTGprNHpIYXdXVGZNMQ?oc=5"
     },
     {
-      "Hash_ID": "2ce48d48685c61dbefff6588e5b15aff",
-      "Data_Coleta": "Sun, 19 Dec 2010 08:00:00 GMT",
-      "Ano": "2014",
-      "Pessoa": "Yuri Almeida",
-      "Fonte": "Google News RSS",
-      "Portal": "news.google.com",
-      "Titulo": "A última Aloha do ano - Portal IN - Pompeu Vasconcelos - Balada IN",
-      "Link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50VmxwUjhMSlRqcW12OUFKSW5jRzlOOFpvY2FJZC11VHV5Vl9SSEVDN213VHZ3NEpyXzFrZklUVFhPRnd5SXQtTVNXVzFmTEkzdWRnVGVzMVBmdVBKNW1vdXozczZIbUpLcUVlVFN3?oc=5"
-    },
-    {
-      "Hash_ID": "fd8c1ae2d99d5311ca990db428549370",
-      "Data_Coleta": "Sun, 13 Apr 2025 07:00:00 GMT",
-      "Ano": "2025",
-      "Pessoa": "Yuri Almeida",
-      "Fonte": "Google News RSS",
-      "Portal": "news.google.com",
-      "Titulo": "Morre aos 65 anos, o jornalista Luís Cardoso - Diego Emir",
-      "Link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNSUpmaW5vYkNvQ2pUVFFva21SRTYzdGZpc3Y1UUR0Vkw1ZG13NUl1Vy1qSmRxTjNvbnZXd3V4NVlyWXVHTl9FQzhsOHVCSllNVklmdzdWeDhRVEhjeHZIZFdBVGpfSXc3dC1IMW82TG1mQUlyY2ZrVG9BdzBPZ00?oc=5"
-    },
-    {
       "Hash_ID": "d7d1832da9f8205bf1445495e211c79c",
       "Data_Coleta": "Sun, 11 Aug 2019 07:00:00 GMT",
       "Ano": "2019",
@@ -253,16 +163,6 @@
       "Link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12ZTEwb1F5dDhiWGpTaDRlR0hBQVJWd0lCdThHakdOLWtoUlR2WmdfMS14NWM0NTh2N1RHbEZFdUdPYjh5UmZnY25QVEpZdGY1elNXMGZrLTdUdjFaSHNocEt4SHk4T0pYMlhFNUpZaw?oc=5"
     },
     {
-      "Hash_ID": "05a56474cfb372c101f73a1e973ec7e1",
-      "Data_Coleta": "Sat, 12 Jan 2013 08:00:00 GMT",
-      "Ano": "2014",
-      "Pessoa": "Yuri Almeida",
-      "Fonte": "Google News RSS",
-      "Portal": "news.google.com",
-      "Titulo": "Ex-participante Yuri é o novo integrante do BBB13 - G1",
-      "Link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSGVrU1NIQ0V6eUxaUEc1TXczQjVFMXF4X1BGYVU1YnZEdWJSQTNFanFpUERkdTE3WS1fOHVjcS1HaTc4c0g5THk0WmsySDNfUEpFXzdJaWxwNlRkU2pXT3I2NFR3aGljOE9RWk5CY0V6QzEtbDZKdG0tRWlwUzdKdXVUUDM0clRHLWtRV21zVk1WY2VzU1ZoOTQxSzhTQjNQLXc?oc=5"
-    },
-    {
       "Hash_ID": "4456f4dccbda54403efba773e04b6e5c",
       "Data_Coleta": "Mon, 23 Nov 2020 08:00:00 GMT",
       "Ano": "2020",
@@ -271,16 +171,6 @@
       "Portal": "news.google.com",
       "Titulo": "Segurança digital, com o jornalista Yuri Almeida, é tema da última Conexão Pascom de 2020 - CNBB",
       "Link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01ZV9nS1JiOGpFYlVEdTVEUVhlR1FpS20wbTBjWExOcnZzZjNlTzQtdTFmZnJQZWt0RkZHektwTlJLUnBZS0ZsemZXQ290X2lrTWpIS2xsbEVjUEwzRC1nQWRaSy1XaEljTXBOTDkxd2Zhd0tBeERBV1h4MG9rT1U?oc=5"
-    },
-    {
-      "Hash_ID": "683c4de4b6ddd9bcf1c814b0810edc52",
-      "Data_Coleta": "Mon, 08 Dec 2025 08:00:00 GMT",
-      "Ano": "2025",
-      "Pessoa": "Yuri Almeida",
-      "Fonte": "Google News RSS",
-      "Portal": "news.google.com",
-      "Titulo": "Bolsonaristas lideram engajamento nas redes sociais entre deputados da AL-BA, diz levantamento - Bahia Notícias",
-      "Link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc0ticG1vN2c0Rkh2bEdVQm5VTng1SWxJZ0VpSi1kTE9jNER0ZlpSNWk4d29HOXlNUlJVLVd3aDZJd2RCdklieGhWSlQzVm9aYVhIdzZJUGIxWVJ2Qm81Qk9NaDc2TldTRFlnMHRoMUhyRVdobkFDTFZaT3UzWFRiVzhaOGVGUmRXanR2V3hGTzVaNUJuQk5RN0RSYnBlMkkzYjVpU3R4ZVNXcVRMN0JCRlNmU1NfRkRQNGNfTlZmM3ZuQXdRbUxPZ3FkMGxqN05QSWRCcGtGQ2I?oc=5"
     },
     {
       "Hash_ID": "fe6d4853422c192487301ec7ef056c4a",
@@ -323,16 +213,6 @@
       "Link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aMV9FSl9Ta0QtU1Rsam43LVhIZkFQV1ZXWVVKSXNiSmRhMjBwWkExMnZmMnNiTF8zN2N4MXp5S0N2aUZpZ01IOW1UZUg3b2lyN21YN1o2SEpERzZqenlDNEJaZDdGdkh4a24tcURGSDEza3NjUV9fM3JKYW5EejTSAYQBQVVfeXFMUHBRT2w3VlYzNkRmbEtKWWt5TGlST1BzWlpjMldzZTlPd2dyaEt2U2JiQ0QyUTFabktROWJFalA0TmZqYXNRLU1pM29TSW9ibC1NMVlnMFdLc2NBWXRyUDRZNHFjZUtXdGJlVE40dDV1cGdUYzg5RVRhZUdyZ2NlZzFjbnVB?oc=5"
     },
     {
-      "Hash_ID": "57e22fccac344baaf5e15e4df1e41c79",
-      "Data_Coleta": "Fri, 21 Mar 2025 07:00:00 GMT",
-      "Ano": "2025",
-      "Pessoa": "Yuri Almeida",
-      "Fonte": "Google News RSS",
-      "Portal": "news.google.com",
-      "Titulo": "IML confirma que ossada encontrada é de marceneiro desaparecido desde outubro de 2023 - afnoticias.com.br",
-      "Link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPb3NMV1ZPcWF5S2xNU0RKN0FXVWs4VHJHZlFBX1NwMEVPdnNDalhHbUgwNVY2OXhWbWU4Mm5BQkJqUy1zczRLQlFoUFlLOFpibEh5aEEyRUZGNGN0NVVrb05qTGI1OGRXd2FzMTFLYlZUNGhpZGJ4S0Y1UUp5LWV0QmNfWjJqTjJIa0UyZWh5bTAxT3Vfb3BDVFJPaWlYRnQzTldlMHkzdW5SbWpoSEpLRTZuY014ejJkLVRDbnJOWXhQckZaNlU1bzhQNFFpQ28?oc=5"
-    },
-    {
       "Hash_ID": "c56aad06cafa22b6985e7b6a39007e82",
       "Data_Coleta": "Fri, 20 May 2022 07:00:00 GMT",
       "Ano": "2022",
@@ -353,16 +233,6 @@
       "Link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZFZNNmpWUi1faXdiYURpOUU4R0NpNGNGakpjV0hQWWtjeUg2X3dFeFB6TjVLekFwNVJidnNILXp4TVk0SE1NZTJMM3RDZVpQRkltU2lUZTkzTlhhVVZaeGJFLXJrWThsNlk3NWE5UFFycEdSMGVPbHFjZzZaUzlMTXpvemtFWVI3c1E?oc=5"
     },
     {
-      "Hash_ID": "9bd505e3687342a13bddc1da06c1e57d",
-      "Data_Coleta": "Fri, 15 Aug 2025 07:00:00 GMT",
-      "Ano": "2025",
-      "Pessoa": "Yuri Almeida",
-      "Fonte": "Google News RSS",
-      "Portal": "news.google.com",
-      "Titulo": "ENTREVISTA – Uma Luedji Luna para cada um, antes que a Terra acabe - Billboard Brasil",
-      "Link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9semE5ZXBZMUdlNVNrejVXcnAwaUpmVjlqUlFGcENzazlId2hfeVhDMDJTYTF6S2Fkek1mUXQxd0dOYzlQQzMyeWFZdDctMmFTaEsyUVB2VXA0WS1hYkdNNHpDVjlyY3c?oc=5"
-    },
-    {
       "Hash_ID": "758c9c53f106fa0d209f7ccba7d0ad21",
       "Data_Coleta": "Fri, 12 Jul 2024 07:00:00 GMT",
       "Ano": "2024",
@@ -381,36 +251,6 @@
       "Portal": "news.google.com",
       "Titulo": "De saída do Flamengo, Yuri de Oliveira viu oferta da MLS 'travar', é sincero sobre pouca chance no clube e carrega para vida o que ouviu de Zico: 'Especial' - ESPN Brasil",
       "Link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQU2ZmRDZJYm90UUpqeWhQU3pBN3FMS3djcHZiaXJ4VHpHRTQ2LWE2VzVGYm5Ua2pPVW94Z3preWVaRjFNenlsT2hGZG9LbV9nM0xhNXZUV1A2eWVGdmxTZ2h5N3RMY3l0TGk4Qm1iZDZxQm9ERDRvTUtscFE3UXlwanJrN21HOHF2ZkQtSThBTTFwa1kzbklXRGVmOU1idWJVbUc0NDVKMUFRWmZTV0tsTmxCeDJzdUctNVJPRThxY3JXWjljdkFDcC1HUHVkSjJOd2NoQWhaVDlkOGtqNGw5c3lmcjJkei1wWENyLUpMU19TcW1rd0xMekp0SzhzNGktYkRGaG1MVmJlazc5Y1VzWWhfNi0?oc=5"
-    },
-    {
-      "Hash_ID": "c34790cad9a1d9c7298ec959b5cc2aeb",
-      "Data_Coleta": "Fri, 07 Nov 2025 08:00:00 GMT",
-      "Ano": "2025",
-      "Pessoa": "Yuri Almeida",
-      "Fonte": "Google News RSS",
-      "Portal": "news.google.com",
-      "Titulo": "CAPITÃO ALDEN LIDERA ENGAJAMENTO ENTRE DEPUTADOS FEDERAIS BAIANOS NAS REDES SOCIAIS - - Bahia Economica",
-      "Link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPU1BPbk1vbV9KWDFLTUVIYzF3T292Wi1nTDhtRUxEcTAzMnBTLWNxS0FtWWZZbXIzYjVPdlBNandjNHQzdkhoZVE0bjBpMzRVTFRQUWwyaWZWeVlrMnpuZXE1QWJkTkF2UEtvMnByVmZ6Z1gtVnljd254YUh0cXJTbi0wR0loRXE0d3hLa0t5Z1pieGlCQlNHRmVFc1k3N1BCV1dZUHViclZzRHpEbVkyS1N5bkhGUDFWR05DaUIxTGJ5eE5Ea0Fj?oc=5"
-    },
-    {
-      "Hash_ID": "8d29ad8566ebe2b8805256651f89f9e1",
-      "Data_Coleta": "Fri, 07 Nov 2025 08:00:00 GMT",
-      "Ano": "2025",
-      "Pessoa": "Yuri Almeida",
-      "Fonte": "Google News RSS",
-      "Portal": "news.google.com",
-      "Titulo": "Pesquisa aponta que só 6 deputados baianos lideram engajamento nas redes - Panorama da Bahia",
-      "Link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSWlUUFd4OW1TSzJpejRqNkxrd2hpMWE1LXNfSmI1VmdieTNPcUEzM3U5RGFtNklTNEgtNU9kbGtDRVppY3VwNkI4ZkdpMTN6T3Y2andCcFg5QXZ1a0tVYlR5MWt0MnVKOXpySGpsSFM3TmdzZ29LbXBoazNDSjdNRmR4aHZNN1U3QXBTRjBkRlJYN0dwYUZRZGF4WU9LTDNWZU9VbElXNA?oc=5"
-    },
-    {
-      "Hash_ID": "c3581523350affd135bf45a908a3c6a6",
-      "Data_Coleta": "Fri, 07 Nov 2025 08:00:00 GMT",
-      "Ano": "2025",
-      "Pessoa": "Yuri Almeida",
-      "Fonte": "Google News RSS",
-      "Portal": "news.google.com",
-      "Titulo": "Saiba quem são os deputados federais da Bahia com melhor engajamento nas redes sociais - Bnews",
-      "Link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcm5sZHNRRUZvaFBLVUNyTnpId0dyTm5hd19TM05GbG9lUE5mc1RYcU1RWUM3N2YxQTUwNGRHZV9jVkVtSHlUQUN6NGFhQlpXblRNVEhSU3oxSXFkeGNIZVJnZG5yaVNlaFJCdE5FZzlaQnlsdEtpWTlYQ1poMERMSmRLdlU4VE1xZ0FadHh5eEYxemFnNEZiUGdPV0hwd2NZMEJjUXAwdkRZaFpub1J6NldLbUJYTklpYXEwZm15ZC03T2dNT1o4NF9WNjJEZVXSAdQBQVVfeXFMUFAtMEgtZVQ5V0QzLXUydzZGcWFIUHpGUlk2VlhGMFhSYy1vUF9kZlByTDNsWmpETnhOSUQ4aVU0NDZBRWdKUXd6ektJTnJsOEIyWTI5NUVlSFpLNTd1LTZuVWtyMmlkVFIyalBfVjB2eTFRLVA3Rnd0UHdNUFVPdjlPYzdwY2otRlp2eDRKQ1liclNuOUNtQmVBTmRVTGh3WDZCS0FhYjBsTHd2UmI0bmx2RmhVaFNhMnVrMTRYTTlUZnBtRzM5YV85RHhZY2ZlZ2NpeVc?oc=5"
     },
     {
       "Hash_ID": "86a6fd767a944e37398462f71a5d49ab",
@@ -1071,6 +911,16 @@
       "Portal": "news.google.com",
       "Titulo": "ChatGPT volta ao jogo: os agentes Sol, Terra e Luna e o que muda no seu trabalho - A Crítica",
       "Link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbmlGazlSeUVQLTJBSWx2MnJraFJRTGFrZWdHc3JXLVcyVEE5YmptSmNrRGlUMkNtZDZBM2NrdTFRR0xrWHpkU2o3TWVPRVpqV2VFb190dUFEaW4xYXU1RmNXZTVMV3pvbW1QSUxobHJVbFp2ZDc3WDNYQkc1MV84bTB0Y01sSGw0czNXZWJsU0VucDMyZm5pd1pRQ1p0VXJfZlljYjgxZUxmckdCZURMMkp2cmlJQWg2XzZxT0ZLejdldjdzSFJfNC1hLXRDOUhm?oc=5"
+    },
+    {
+      "Hash_ID": "2ce48d48685c61dbefff6588e5b15aff",
+      "Data_Coleta": "2026-10-23 14:11:37",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "A última Aloha do ano - Portal IN - Pompeu Vasconcelos - Balada IN",
+      "Link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50VmxwUjhMSlRqcW12OUFKSW5jRzlOOFpvY2FJZC11VHV5Vl9SSEVDN213VHZ3NEpyXzFrZklUVFhPRnd5SXQtTVNXVzFmTEkzdWRnVGVzMVBmdVBKNW1vdXozczZIbUpLcUVlVFN3?oc=5"
     },
     {
       "Hash_ID": "d030452c7a9937068a0483d6c03d52be",
@@ -2523,6 +2373,16 @@
       "Link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOU81bVRYUTNpMi0wRzMzX2xJRUppWjdaRjE2NEY4LXF3a0ZYV2VFaUVBQlFQdWxYU3c4YS1SRjhIM1BjV2lEWVVVWkJLX3ZxUGNhOUEyYWthLWN0blV5YzgzZ3dVdFVpTjBydkRJS3RQemV0ZHYxM2hLRF9ia18yeEV1YnVvV1U3UDd5WkVJcU1KZFN2R0VKVTZUeGZRRzRWSld2OGxaQThDQdIBrwFBVV95cUxPSWJoV1dYSE1XVC05TllVUTVsUmM3V3Atb3JBZ3RFendtOEJJcWhyczVvcVF1UEN4cXlJdjh1akVXV25kOGpCUzNzVklBUWluUWZsbVM5R21ySWUxOGtQa0dINTg5YWpPUVEwdkR4bVMySzFxUzRZYkpCX1NKV0puVzhJczByM0VLbENoRDY2Z2RtTUo4X3lkNHBUV0syODAzelY1SWtnVV90bjRlRlI0?oc=5"
     },
     {
+      "Hash_ID": "5ad1e5dbff48e46b6d71b1b25b99b97d",
+      "Data_Coleta": "2026-08-11 10:08:11",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Me poupem! - Portal Diário do Aço",
+      "Link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqNExWbU1YcGtrdkxEQ3ZBcHNWb2U4R0pxb3g3UXJyWnFjSzV5a2dUWjNHNmdxbjZ3NFlKN0c5M2NrdF9KRjJsMUZLaGNKWWJSc2RycFN3akVKT3ROVXF2dC1n?oc=5"
+    },
+    {
       "Hash_ID": "6d7a029639510fc725a56451f16117af",
       "Data_Coleta": "2026-08-11 10:08:11",
       "Ano": "2026",
@@ -2783,6 +2643,16 @@
       "Link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdzRKdm0xMWctcUZCZDl3TjFYU2QxcDhCeE10YlFCSHJhYWM1Skt1Vk5OZFR4aXppcWlfUi0zTXFZLURQVTk5dkZvdnp0eFlWSnN6OFNfSkE0MElzcFlzOWJ6MzlFSDRHaFN0MmU3Z2h3RWRucmRXQ2tGeEc0QXU5cTQ3bUpYU0VBalF3SE4xdnV3WU0tcFdEdW5JcDExdFZCa0dnNGlZWmdCbzZLQVl0TTdIOHVEczFFcDA3OXRFYlBUYVpfZ0w5bjlVYkJTeEFCZzFsd250Tmg?oc=5"
     },
     {
+      "Hash_ID": "9bd505e3687342a13bddc1da06c1e57d",
+      "Data_Coleta": "2026-08-03 09:13:04",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "ENTREVISTA – Uma Luedji Luna para cada um, antes que a Terra acabe - Billboard Brasil",
+      "Link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9semE5ZXBZMUdlNVNrejVXcnAwaUpmVjlqUlFGcENzazlId2hfeVhDMDJTYTF6S2Fkek1mUXQxd0dOYzlQQzMyeWFZdDctMmFTaEsyUVB2VXA0WS1hYkdNNHpDVjlyY3c?oc=5"
+    },
+    {
       "Hash_ID": "1cc4399d0520e745c0e7edf93d95384e",
       "Data_Coleta": "2026-08-03 09:13:04",
       "Ano": "2026",
@@ -2791,6 +2661,16 @@
       "Portal": "news.google.com",
       "Titulo": "Luna-25 já a caminho da Lua no retorno russo ao satélite da Terra - Hora do Povo",
       "Link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZEU2OUhINWNrdkRsUm1GYzVPbEJVQkdYOS1lNzBBUUczR29ESWJWc3diYnQ0aXJsSTJsYy10VnRyeUJwS3FlTHVBX3lQZmpWUmpXenhqSDIyX0RQQ0gtVkNBZFJybHBNRlcyaGNTUF9tY1I3bDd6Yk9RMDFqU2FpeEViOTlobUs4WktrOWJ5NmFtX2xmN2tj?oc=5"
+    },
+    {
+      "Hash_ID": "c66fd97cb11cd51302a7fab51945a353",
+      "Data_Coleta": "2026-08-03 09:13:04",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Polícia apreende 130 kg de maconha dentro de guarda-roupas, em João Pessoa - G1",
+      "Link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQXzgxZjdjZEdXNEdDak9WVXJaOW1rVk1qV1NXem5HYXZyN2pfUk9SRXVtT0loNjBEWTJYZU9HYm9PeVE1SU4xMHJtUENQWWpTdmdRVDJod2lQMEoyR1J2VU12LWxDV0RPWGE5Ny1qWTg2aXowaGNnei15b3lwTlhUM1hxUDFZX29ERU1ZaVlwdW9jbWs0c2kyb0N1WGZFTnNzM2hWUjdONGlrbVVQUFZPVGxjN21yS1p5SDZwdmM3bm14M2VlYjdxdjJn0gHYAUFVX3lxTE9DTWswam10ejFPdm1uZmN5ZTZ3UGVXWkpWSjcxRkRNd1VBdnJGSnJDQi0xdUlKRFNISGlqX3FYcHNzOUJEdms1MEJfQ0FJZmxrZVVwTm9nM1BfZlBrMFlEZXA0MlRKY3EwZUVvclA0LU1TSUtLTmVhVkplVkMyNkxjdEItN3EwNGxIalN5Wk41STEzMnF0bnpVZzVuRFlSZlVwN3dOZ3BmOFJWeFR1dEh3dmdLRVlOemZfYzBnRElQaGY2cHhnUnUxa3NIc1J6eXNDZ3QxWk9OVw?oc=5"
     },
     {
       "Hash_ID": "0bbe1972f642da417773f1028df6208c",
@@ -2843,6 +2723,26 @@
       "Link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYThIYkpWRmFDQ2FOMXNNaTRwV3ptSXdKUmtDUUZ5bnEza0h3S2I2NXJpQmIyNVV3ZWpqbVd4dHJsLWdhZFpBUTBOVE82bFdCZlBYMUgzVUdqMVUtM2lldUgxYjJmWmF3ZFNQVHIwUlpoY1l3YWxmTTgwdWI0UEwyWkVSc0h4RGRZdmd3ekk0Tk9BT1l2ZWFHQmwyX0JXRmlIdUhyVHJmSVFfZmdsTWc?oc=5"
     },
     {
+      "Hash_ID": "683c4de4b6ddd9bcf1c814b0810edc52",
+      "Data_Coleta": "2026-08-03 09:13:04",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Bolsonaristas lideram engajamento nas redes sociais entre deputados da AL-BA, diz levantamento - Bahia Notícias",
+      "Link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc0ticG1vN2c0Rkh2bEdVQm5VTng1SWxJZ0VpSi1kTE9jNER0ZlpSNWk4d29HOXlNUlJVLVd3aDZJd2RCdklieGhWSlQzVm9aYVhIdzZJUGIxWVJ2Qm81Qk9NaDc2TldTRFlnMHRoMUhyRVdobkFDTFZaT3UzWFRiVzhaOGVGUmRXanR2V3hGTzVaNUJuQk5RN0RSYnBlMkkzYjVpU3R4ZVNXcVRMN0JCRlNmU1NfRkRQNGNfTlZmM3ZuQXdRbUxPZ3FkMGxqN05QSWRCcGtGQ2I?oc=5"
+    },
+    {
+      "Hash_ID": "c34790cad9a1d9c7298ec959b5cc2aeb",
+      "Data_Coleta": "2026-08-03 09:13:04",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "CAPITÃO ALDEN LIDERA ENGAJAMENTO ENTRE DEPUTADOS FEDERAIS BAIANOS NAS REDES SOCIAIS - - Bahia Economica",
+      "Link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPU1BPbk1vbV9KWDFLTUVIYzF3T292Wi1nTDhtRUxEcTAzMnBTLWNxS0FtWWZZbXIzYjVPdlBNandjNHQzdkhoZVE0bjBpMzRVTFRQUWwyaWZWeVlrMnpuZXE1QWJkTkF2UEtvMnByVmZ6Z1gtVnljd254YUh0cXJTbi0wR0loRXE0d3hLa0t5Z1pieGlCQlNHRmVFc1k3N1BCV1dZUHViclZzRHpEbVkyS1N5bkhGUDFWR05DaUIxTGJ5eE5Ea0Fj?oc=5"
+    },
+    {
       "Hash_ID": "98acd1ef47da55431263f99eca03c5ad",
       "Data_Coleta": "2026-08-03 09:13:04",
       "Ano": "2026",
@@ -2863,6 +2763,26 @@
       "Link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT25ZNkxvWWlSSmEwVDVQQ1hiZnByRG0zRWlSVmdZREZGRGU4Q3o3bHVrdXVvR0hGUlVpeldkSTZWMHpxRGNTaHZGcDJLM29aQk5Ic1RyaFJSXy1pV2VMY1hSTWJNMUVhWk5OWGdwcnJPTmtHRS16U2VUZnljakpZeHdkZW0xTlVEMXN1bVIwRnd2ZDVHSXRObFk5UEY2bi0tSTQ3NmhvNUw1Y1Z3X2VHdWU2S2szeDQ?oc=5"
     },
     {
+      "Hash_ID": "bcdb5f20e287d056c3885ea556c057f7",
+      "Data_Coleta": "2026-08-03 09:13:04",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Em evento de integração, Semsa Manaus destaca carreira e valorização do servidor - Prefeitura de Manaus",
+      "Link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPalJob2FYaDFDamM5N2drMlVnczEtcFlXMVF6Mm95UFFYY3J3cW5wRWlQLUFWVy1rV0lodXJ0YmExaXhyRHpxZ3N2OGJiS3lVQTU3MkNuOXZSNUJBMl9BTXllbTJRTWJqa3o3b3BWZ3FScUZWeWRTV01aOVFQd3BSMEpqcHhtSFNNdUNjZGppVUVFdm5VenJFSERoSlBZLVJLeEY0X1Q0emN1Z3M5NmFTaVpfamRWUQ?oc=5"
+    },
+    {
+      "Hash_ID": "52a747de7ab6fcb3b1b1a61b51724f78",
+      "Data_Coleta": "2026-08-03 09:13:04",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Polícia investiga morte de jovem atropelado na BR-116, em Caxias do Sul - Leouve",
+      "Link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb2xWOUpJczhkb2xNNG13dW03eTN4YTN6WWViVHljNjJObk8zZ3RFbzQ3T19DbE96cFNFREFpd0gyUW9WM0c4dTRmWnU2SkdxZmV2a2VQM256Smc4MWRsMWgzQ1VoMlpaZlQ0LXVvVk5lMExjbjFDLW5jWTdVMjJNTmRnYy1DUnFFWGJpZHlncm1sM0NMQzhXQnFwdGFoc3FuVmxLN1RZZ3MxaXlYSjhZcVVn?oc=5"
+    },
+    {
       "Hash_ID": "78428d9b1eb03a8cebf3102905e4c9ea",
       "Data_Coleta": "2026-08-03 09:13:04",
       "Ano": "2026",
@@ -2881,6 +2801,26 @@
       "Portal": "news.google.com",
       "Titulo": "Cisp de Alagoinhas debate fortalecimento de ações de combate à criminalidade - Ministério Público do Estado da Bahia. |",
       "Link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBTZkI3ODNoYXNuOFdrc2dBVzAzRnZOYkdaZkVtRWdKN2cwZnAySFk0SHZDZjVUcE85a214VXo5NTFNelJ6ZUJoMzZYZHM?oc=5"
+    },
+    {
+      "Hash_ID": "4156ce5051b5cc1aba3c94a67d855556",
+      "Data_Coleta": "2026-08-03 09:13:04",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Memes ganham espaço no marketing político - Terra",
+      "Link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmg3SzFHcGNrOE1TRDBJc2VlWEpZRy1qQ2MxTzl5QURsY0JSWGNUcVlNTWE3T21Vd18xMUZ5RHJPQlJMaDNLQnJIVmZLZGZCOGxQWXNoLUxQekZVY3pzV1pLS250TlpkVDhOMlkxdmFDTHIzWFN6T296UndDNV9QMU1zNlJaZ01scWZ5NVB5dktSRldtWTZ4UktRV3lXYndYVHU2OTZHYXl4TU9ZZU90VU5WUlJBaW9GRTEwZUZn?oc=5"
+    },
+    {
+      "Hash_ID": "e9219854a37dd12625aea6994db39908",
+      "Data_Coleta": "2026-08-03 09:13:04",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Brandão decide ficar no governo e apoiar Orleans; Senado deve ficar com Weverton e Fufuca - atual7.com",
+      "Link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM2hacW9MR2dPclR3ZkRoM1lUZXp0TFJDVWFZV3ZVd0RZWlU0TTNKRDJHZnUwNlJuN1loS0lwaURQVUhicWN5eEJzNEZPUWRDZ1A3dVlmdzExOU9jYlBHMGt5TEM0dDhYMW80eHZxdTV0Yk9ieGdWekNYMWdVMUVvS3dOSF9uMGFlcFM1bWU0eWo0TEJmY3E0Wi1CWVZaN3ptSHM3WnRSNVlPWmhtTEs0MGg4X1BNcldTZFVv?oc=5"
     },
     {
       "Hash_ID": "21a6f13effdd159affa1b8d097c8f66c",
@@ -2933,6 +2873,36 @@
       "Link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PUlRoRldiN2lraEVEZ0RpV2lSems2aXJkc2ZTN3oxaG9lVG1KaW9ycXVvaUxXTWNiY1g5SlpnM3A5WUNoQ0NDdFctQ1B0LXRCcGpZOWdFc0hUOGcxcDZPZnh4QTIwZUtpb2tXd25OVVlNNlNIR2dnSHc4RUXSAYsBQVVfeXFMUHJGQjVDWllHd3hiR0JHcU1MbWpjb2tJZkFuUS10cHFrMldtSjlIb18tcEdlVXI3Y2ZPZ1gyandsa3VrcHZ0Sy00a0ZiQnB4a1VNeHFpSlVqaXhVLUhJQk1zdDJFd1RuOTJRMHpBcEhJN2xLS2RaUjZ2S1VERFBTb3pFQXZCb1VMVHA0VQ?oc=5"
     },
     {
+      "Hash_ID": "1e77affd63579bbcd903b90a8dffd954",
+      "Data_Coleta": "2026-08-03 09:13:04",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Três corpos são encontrados carbonizados dentro de carro na zona rural de Itabuna, sul da Bahia - G1",
+      "Link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRFhtYjNlWklqUU1KNk1JTnk4azJKalNxbGo3VHItX0c1S3dRc3JZVW14YTMxWmxBMkxhc2VxM21LNXFBelRsNFJSNkM2Sm9QV3BKT2pHUmlLYnF4UmJwZWdETW5RSkhXWGNTZFd0QmZSOC16Tk5tNTdzU1pRMGJiUzJJUFU0eGdvN3ppSEJJbWRZT2dwdjZ6Tm44Y0Vtdm1TbFNqWG1tbVRDQTZTc0pvN2JncVdMLVVGWmRFZllrX1ZTTmhvLTUwRm84RGZkSDFSRVNZMmFPWHlKVURkaFlZWERicw?oc=5"
+    },
+    {
+      "Hash_ID": "8d29ad8566ebe2b8805256651f89f9e1",
+      "Data_Coleta": "2026-08-03 09:13:04",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Pesquisa aponta que só 6 deputados baianos lideram engajamento nas redes - Panorama da Bahia",
+      "Link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSWlUUFd4OW1TSzJpejRqNkxrd2hpMWE1LXNfSmI1VmdieTNPcUEzM3U5RGFtNklTNEgtNU9kbGtDRVppY3VwNkI4ZkdpMTN6T3Y2andCcFg5QXZ1a0tVYlR5MWt0MnVKOXpySGpsSFM3TmdzZ29LbXBoazNDSjdNRmR4aHZNN1U3QXBTRjBkRlJYN0dwYUZRZGF4WU9LTDNWZU9VbElXNA?oc=5"
+    },
+    {
+      "Hash_ID": "05a56474cfb372c101f73a1e973ec7e1",
+      "Data_Coleta": "2026-08-03 09:13:04",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Ex-participante Yuri é o novo integrante do BBB13 - G1",
+      "Link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSGVrU1NIQ0V6eUxaUEc1TXczQjVFMXF4X1BGYVU1YnZEdWJSQTNFanFpUERkdTE3WS1fOHVjcS1HaTc4c0g5THk0WmsySDNfUEpFXzdJaWxwNlRkU2pXT3I2NFR3aGljOE9RWk5CY0V6QzEtbDZKdG0tRWlwUzdKdXVUUDM0clRHLWtRV21zVk1WY2VzU1ZoOTQxSzhTQjNQLXc?oc=5"
+    },
+    {
       "Hash_ID": "4ab42f409c27983d3ca89497c0bfba8d",
       "Data_Coleta": "2026-08-03 09:13:04",
       "Ano": "2026",
@@ -2951,6 +2921,16 @@
       "Portal": "news.google.com",
       "Titulo": "Vítima de assassinato nesta 6ª em ST é natural do Ceará, diz Polícia Civil - Farol de Notícias",
       "Link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ3hpN2t2TDRMYkh2YVA0RVRzM04yZnJSQmNJYnpMd1BSZTRDWVFYYlRGNDVYMFcxU1dwUnNzS1M4dmlTYjlwemVQNU9NNXhVYVJaMFFkVUdXNV9yLVlFUVd4VklNdFZHVmFwU2FVWjlfRWlHdmpZY2ZkcVRRbmtHcDdSQXdBRHZLOTBONS1zNy1BQ2p6bTZTMGxfMTBseWU3Q25yOXJoVldSR0tPV1FPLUxGaDBPNGvSAbcBQVVfeXFMTmd4aTdrdkw0TGJIdmFQNEVUczNOMmZyUkJjSWJ6THdQUmU0Q1lRWGJURjQ1WDBXMVNXcFJzc0tTOHZpU2I5cHplUDVPTTV4VWFSWjBRZFVHVzVfci1ZRVFXeFZJTXRWR1ZhcFNhVVo5X0VpR3ZqWWNmZHFUUW5rR3A3UkF3QUR2SzkwTjUtczctQUNqem02UzBsXzEwbHllN0NucjlyaFZXUkdLT1dRTy1MRmgwTzRr?oc=5"
+    },
+    {
+      "Hash_ID": "c3581523350affd135bf45a908a3c6a6",
+      "Data_Coleta": "2026-08-03 09:13:04",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Saiba quem são os deputados federais da Bahia com melhor engajamento nas redes sociais - Bnews",
+      "Link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcm5sZHNRRUZvaFBLVUNyTnpId0dyTm5hd19TM05GbG9lUE5mc1RYcU1RWUM3N2YxQTUwNGRHZV9jVkVtSHlUQUN6NGFhQlpXblRNVEhSU3oxSXFkeGNIZVJnZG5yaVNlaFJCdE5FZzlaQnlsdEtpWTlYQ1poMERMSmRLdlU4VE1xZ0FadHh5eEYxemFnNEZiUGdPV0hwd2NZMEJjUXAwdkRZaFpub1J6NldLbUJYTklpYXEwZm15ZC03T2dNT1o4NF9WNjJEZVXSAdQBQVVfeXFMUFAtMEgtZVQ5V0QzLXUydzZGcWFIUHpGUlk2VlhGMFhSYy1vUF9kZlByTDNsWmpETnhOSUQ4aVU0NDZBRWdKUXd6ektJTnJsOEIyWTI5NUVlSFpLNTd1LTZuVWtyMmlkVFIyalBfVjB2eTFRLVA3Rnd0UHdNUFVPdjlPYzdwY2otRlp2eDRKQ1liclNuOUNtQmVBTmRVTGh3WDZCS0FhYjBsTHd2UmI0bmx2RmhVaFNhMnVrMTRYTTlUZnBtRzM5YV85RHhZY2ZlZ2NpeVc?oc=5"
     },
     {
       "Hash_ID": "facfdc50d885000d4cba2c538c7262b2",
@@ -2973,6 +2953,16 @@
       "Link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aZ2hUOE0ySUlNRVVCNTBXU0taelgzWHMtZC1lTEdhc01qQU51MW9VcmNOb1hOOUU4RVA0ejB2VDRnZXlFMGJvbWIxa0FHOVFzc1ZnZ0k3OEhQdjhVMF9wRw?oc=5"
     },
     {
+      "Hash_ID": "fd8c1ae2d99d5311ca990db428549370",
+      "Data_Coleta": "2026-08-03 09:13:04",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Morre aos 65 anos, o jornalista Luís Cardoso - Diego Emir",
+      "Link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNSUpmaW5vYkNvQ2pUVFFva21SRTYzdGZpc3Y1UUR0Vkw1ZG13NUl1Vy1qSmRxTjNvbnZXd3V4NVlyWXVHTl9FQzhsOHVCSllNVklmdzdWeDhRVEhjeHZIZFdBVGpfSXc3dC1IMW82TG1mQUlyY2ZrVG9BdzBPZ00?oc=5"
+    },
+    {
       "Hash_ID": "c5148ad8c9570033050d7590cd797839",
       "Data_Coleta": "2026-08-03 09:13:04",
       "Ano": "2026",
@@ -2981,6 +2971,16 @@
       "Portal": "news.google.com",
       "Titulo": "Fábio Macedo é denunciado pelo MP em investigação por suposto estupro de vulnerável - Marrapá",
       "Link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTEhoODJPYW4zRzNBdmZsY2dmUUh3bl9ESy1IbnpqQlZLYXFIUDJ4TC1tVWd3aEprUHN4eEY5THFROU9MYXpVbHpzZ3NxYVR3VTItRWJ6VkhpTDJlSG44QUlncHVuN1I3YXZJVTIyejFBU3pKekRqT3ZiU3ZXMDNRQjlTalptTlVId2NyTGtILTlWVTF6X2lPNzJFSHVzMG9WLXhMaHN5OA?oc=5"
+    },
+    {
+      "Hash_ID": "57e22fccac344baaf5e15e4df1e41c79",
+      "Data_Coleta": "2026-08-03 09:13:04",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "IML confirma que ossada encontrada é de marceneiro desaparecido desde outubro de 2023 - afnoticias.com.br",
+      "Link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPb3NMV1ZPcWF5S2xNU0RKN0FXVWs4VHJHZlFBX1NwMEVPdnNDalhHbUgwNVY2OXhWbWU4Mm5BQkJqUy1zczRLQlFoUFlLOFpibEh5aEEyRUZGNGN0NVVrb05qTGI1OGRXd2FzMTFLYlZUNGhpZGJ4S0Y1UUp5LWV0QmNfWjJqTjJIa0UyZWh5bTAxT3Vfb3BDVFJPaWlYRnQzTldlMHkzdW5SbWpoSEpLRTZuY014ejJkLVRDbnJOWXhQckZaNlU1bzhQNFFpQ28?oc=5"
     },
     {
       "Hash_ID": "f4b38790348dfd90a9775526c0045b2d",
