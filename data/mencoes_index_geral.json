@@ -1,6 +1,6 @@
 {
-  "ultima_atualizacao": "2026-12-07T22:45:19.878647+00:00",
-  "total_mencoes": 324,
+  "ultima_atualizacao": "2026-12-08T21:17:38.368866+00:00",
+  "total_mencoes": 326,
   "mencoes": [
     {
       "Hash_ID": "52a747de7ab6fcb3b1b1a61b51724f78",
@@ -601,6 +601,26 @@
       "Portal": "jusbrasil.com.br",
       "Titulo": "Menção identificada na busca web",
       "Link": "https://www.jusbrasil.com.br/diarios/71391259/dou-secao-2-05-06-2014-pg-19"
+    },
+    {
+      "Hash_ID": "07746064b4a1947e4df8675c72519444",
+      "Data_Coleta": "2026-12-08 21:17:35",
+      "Ano": "2026",
+      "Pessoa": "Ana Gabriela",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Daniel Castanho, fundador e presidente do Conselho de Administração da Ânima Educação, é o convidado de Sonia Racy (@soracy) no programa 'Cenários'. Nessa edição, o empresário destaca a importância de um ecossistema de aprendizagem inovador - Instagram",
+      "Link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pM0ZLSFBhYXlqOXQ3QjRwVEV4U2o2VThUaFZjdUxic3BGdVQ0WGpkSUpnZ2VQcVZtczFwdkRxR0xudVJuX2NEQjFVMDIwTGFKVXc?oc=5"
+    },
+    {
+      "Hash_ID": "05ed5bfc0b5c0682fd5eb35c93e19489",
+      "Data_Coleta": "2026-12-08 21:17:33",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Stéfano Yuri - Transfermarkt",
+      "Link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXWGVFX3lCblIxZDNBZTBmdHo3Uk81Y3ViZC1RTTNGZEx4a1lTSHlLa2U0OWV0UzB2NDBMclduUGo4bm5jRnFtbEVZb19QVkFOaFQzenFCWXRDX0RvWVdYWmlDc09mamRlbTg1cWttYUk?oc=5"
     },
     {
       "Hash_ID": "59af3117ac0c4e19b8acfc999acc8118",
