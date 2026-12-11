@@ -1,6 +1,6 @@
 {
-  "ultima_atualizacao": "2026-12-09T23:59:52.896904+00:00",
-  "total_mencoes": 326,
+  "ultima_atualizacao": "2026-12-11T02:31:31.758061+00:00",
+  "total_mencoes": 327,
   "mencoes": [
     {
       "Hash_ID": "52a747de7ab6fcb3b1b1a61b51724f78",
@@ -601,6 +601,16 @@
       "Portal": "jusbrasil.com.br",
       "Titulo": "Menção identificada na busca web",
       "Link": "https://www.jusbrasil.com.br/diarios/71391259/dou-secao-2-05-06-2014-pg-19"
+    },
+    {
+      "Hash_ID": "b788a4b929a3e47caecdfd1ab5839884",
+      "Data_Coleta": "2026-12-11 02:31:28",
+      "Ano": "2026",
+      "Pessoa": "Ana Gabriela",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Ana Gabriela dos Santos - CBF",
+      "Link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQnc5RmtYLTBqdXlnWXREc3JEMGlaT0Z5TXRyVG00RHlGRVFyNkdEaHZuVTlXQnNXazI3ZmRybkU5aUxZaUVFNUtIMHItOTBaTVg3bV9WZVBQa2xmRmtsOEloS05QcGowcWk3UXRIS3pJb2NPdXJySk5XMm05ZERiWm1adWdRU0M2QUZ2eE9n?oc=5"
     },
     {
       "Hash_ID": "07746064b4a1947e4df8675c72519444",
