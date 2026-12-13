@@ -1,6 +1,6 @@
 {
-  "ultima_atualizacao": "2026-12-12T02:22:36.103233+00:00",
-  "total_mencoes": 328,
+  "ultima_atualizacao": "2026-12-13T01:05:34.103865+00:00",
+  "total_mencoes": 330,
   "mencoes": [
     {
       "Hash_ID": "52a747de7ab6fcb3b1b1a61b51724f78",
@@ -601,6 +601,26 @@
       "Portal": "jusbrasil.com.br",
       "Titulo": "Menção identificada na busca web",
       "Link": "https://www.jusbrasil.com.br/diarios/71391259/dou-secao-2-05-06-2014-pg-19"
+    },
+    {
+      "Hash_ID": "aece568c22b088ef006f943bbb3542d7",
+      "Data_Coleta": "2026-12-13 01:05:30",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Influenciadora anuncia gravidez após namorado ser morto no Ceará - G1",
+      "Link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS3hRWjYtcU1wUGpYVTExeWVScTJhRVBzdHlaU2loc29oVmh4VUdfQjFGc2txb2ZOb0UxOWdXYU13YTF2bTM0c1hJODctaU11cmxFNTFaSmdFSlo3UWpYNG1aLTJhOGpIaFExMzFqSmlCS25QbWtBMDJlek9tMmJmR3pLY3hLY3R5UWVoei1ZY09oWlRXVUFlcEFIS3dMMDZVQ0NwVXJMZ1p0N29kTjRwVmFOYllVWk1rWlRnaG4wZ3NSQnBwUzZsekhHUHJQb1Q1VnZFLUdlOEI4bUItemotLW9fcEo?oc=5"
+    },
+    {
+      "Hash_ID": "8321442e197d6aecb96ab7240d103caf",
+      "Data_Coleta": "2026-12-13 01:05:30",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Namorado de influencer é morto a tiros no bairro Sapiranga - O POVO",
+      "Link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdFBobHpHR19ETEtuWDc2OWIxU1VJZUw1Yko5aVN1QkQ2Rm9SX0VlRjkwSWIyY01zdVdmR25tRHZRcDN1TWkyVmNLcm1MYjI2TjdHZXNESlFEY1dhTFJPLUtjWnlpSXU3Z3FiMi1zMEg3MHpuVDVSa3AtLTFORW5FYThvcEZjRmtoa1FYSkgtUFJxR2FrUUlxZ2w3dTVSa2M0VEhVb0I2UE15bEhTRFNzZTd3N0pJQQ?oc=5"
     },
     {
       "Hash_ID": "f3368835490c17cde56600c63aaac5ed",
