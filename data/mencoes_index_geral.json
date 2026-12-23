@@ -1,6 +1,6 @@
 {
-  "ultima_atualizacao": "2026-12-22T16:39:08.487855+00:00",
-  "total_mencoes": 339,
+  "ultima_atualizacao": "2026-12-23T16:29:40.429117+00:00",
+  "total_mencoes": 341,
   "mencoes": [
     {
       "Hash_ID": "a586031aa55c085381b86c7097143550",
@@ -531,6 +531,26 @@
       "Portal": "jusbrasil.com.br",
       "Titulo": "Menção identificada na busca web",
       "Link": "https://www.jusbrasil.com.br/diarios/71391259/dou-secao-2-05-06-2014-pg-19"
+    },
+    {
+      "Hash_ID": "762300ff084422735165a7bca0d3d7d1",
+      "Data_Coleta": "2026-12-23 16:29:35",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Atleta de fisiculturismo, carioca Victor Luna \"Big Boy\" morre vítima de Covid-19 - ge",
+      "Link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVVdkMEpXempUWlZydWNuaDJxU01vMGxxUHNhbVNpWDFJOERnOU9JNjRZT1g5RC1ZT1daanJVVGw1MGZtNUV5ZldIZEVzYmtGdGczX25uS1ZraXBKanhrVWFQcXZlNGRVVDNvbjB6ZDFTaXNqbnp1ZjgybEhaSE5XYURGZkdOR1BTOXBMQ1RzV21WZWZNNlQ3UHR5Slh0TnZFaVRwTUNZZUUwb1J6Qm10M29IcDh6Z091QUNQRGVrTnBxdXFsZVdz0gHWAUFVX3lxTE9wSHlsSTZ5OHl5NGpRcXlkcklBMWI1ODdlSXZ2SC1JbHlDRnB3RE9OQmVlMXBHdi1lU1B2d2FpNW94UEsySklUOHZwa0d1Z0Z6Yjk4U0RKWjBYd1U4YVhrdkF1MkVzbEpxUU1ieGlzdS10MjhEdnhLcUkxVFY0YVBrSzljUmtRU0hYRGg1ZldOT0JiZmRQTElsdTFGazBieWlhNU95V2pYRmpkS1NxbkVIdGdreXowNHlqQXFKckxkS1VKSTRORUlVbG1TZHZsMERJR3o0emc?oc=5"
+    },
+    {
+      "Hash_ID": "cf2c7f73dbcceffdbc83a13ec0d36f8a",
+      "Data_Coleta": "2026-12-23 16:29:35",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Influenciadora grávida perde namorado baleado a tiros; veja o que houve - contigo.com.br",
+      "Link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWmUtejAwOUo5RjRsNUMzeE9BbDRKYVh1SklnS013RUNZVE95alJjNl9WajREeW5ZbjJrR19ZaDlBclFJRjc0WWdERGd4XzRqbEp4OWN5WFpSWlZxNDBBcndoeWxYQ00yOHRpZm9OYUNUWDJsVUFubjU5ek5WdGJGUzdrZmE0UXkzQXNSOUZmTDRHVWJJVExfd2tqZ0VDcjV5VmIzTE1McWZadmdPYUZQUTc2bjRGRDA?oc=5"
     },
     {
       "Hash_ID": "7b545090fed513d90db3361cac9f07c9",
