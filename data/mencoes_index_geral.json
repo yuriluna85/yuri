@@ -1,6 +1,6 @@
 {
-  "ultima_atualizacao": "2026-12-23T16:29:40.429117+00:00",
-  "total_mencoes": 341,
+  "ultima_atualizacao": "2026-12-24T16:23:25.515723+00:00",
+  "total_mencoes": 342,
   "mencoes": [
     {
       "Hash_ID": "a586031aa55c085381b86c7097143550",
@@ -531,6 +531,16 @@
       "Portal": "jusbrasil.com.br",
       "Titulo": "Menção identificada na busca web",
       "Link": "https://www.jusbrasil.com.br/diarios/71391259/dou-secao-2-05-06-2014-pg-19"
+    },
+    {
+      "Hash_ID": "405ee568041ef4a5505142a4d32d7137",
+      "Data_Coleta": "2026-12-24 16:23:21",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Vítima de assassinato nesta 6ª em ST é natural do Ceará, diz Polícia Civil - Farol de Notícias",
+      "Link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ3hpN2t2TDRMYkh2YVA0RVRzM04yZnJSQmNJYnpMd1BSZTRDWVFYYlRGNDVYMFcxU1dwUnNzS1M4dmlTYjlwemVQNU9NNXhVYVJaMFFkVUdXNV9yLVlFUVd4VklNdFZHVmFwU2FVWjlfRWlHdmpZY2ZkcVRRbmtHcDdSQXdBRHZLOTBONS1zNy1BQ2p6bTZTMGxfMTBseWU3Q25yOXJoVldSR0tPV1FPLUxGaDBPNGs?oc=5"
     },
     {
       "Hash_ID": "762300ff084422735165a7bca0d3d7d1",
