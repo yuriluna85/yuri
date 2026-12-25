@@ -1,6 +1,6 @@
 {
-  "ultima_atualizacao": "2026-12-24T16:23:25.515723+00:00",
-  "total_mencoes": 342,
+  "ultima_atualizacao": "2026-12-25T16:28:58.733378+00:00",
+  "total_mencoes": 343,
   "mencoes": [
     {
       "Hash_ID": "a586031aa55c085381b86c7097143550",
@@ -531,6 +531,16 @@
       "Portal": "jusbrasil.com.br",
       "Titulo": "Menção identificada na busca web",
       "Link": "https://www.jusbrasil.com.br/diarios/71391259/dou-secao-2-05-06-2014-pg-19"
+    },
+    {
+      "Hash_ID": "0736bf2b04a160d830a404116efff942",
+      "Data_Coleta": "2026-12-25 16:28:55",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Yuri Mamute - CBF",
+      "Link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTE5vekJjUDdaNUtyM2Rtalg2R1ZoRmRGLVd5dWdDOTMzRzl4VEY4dWh5cHVXdkE0WXhXclQxWjJLTXhPcXU5RlJ2bUlUaENCVzJkM2Jadkg1TmdUWTNkNlpzZXpBdGQ2Xzl6RjE5TkRTRmoxYlZrdUlZZ2JwMm91TkZWR0NrNWw4cmZaZTFqVmZsLXQ3?oc=5"
     },
     {
       "Hash_ID": "405ee568041ef4a5505142a4d32d7137",
