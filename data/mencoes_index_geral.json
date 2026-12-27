@@ -1,6 +1,6 @@
 {
-  "ultima_atualizacao": "2026-12-26T15:38:56.510741+00:00",
-  "total_mencoes": 343,
+  "ultima_atualizacao": "2026-12-27T16:01:52.600620+00:00",
+  "total_mencoes": 344,
   "mencoes": [
     {
       "Hash_ID": "a586031aa55c085381b86c7097143550",
@@ -531,6 +531,16 @@
       "Portal": "jusbrasil.com.br",
       "Titulo": "Menção identificada na busca web",
       "Link": "https://www.jusbrasil.com.br/diarios/71391259/dou-secao-2-05-06-2014-pg-19"
+    },
+    {
+      "Hash_ID": "38e8379fa34e7101acb04281ef7567fc",
+      "Data_Coleta": "2026-12-27 16:01:48",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Flamengo bate o martelo sobre Yuri Alberto e impõe condição para acordo - Bolavip Brasil",
+      "Link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTjBaTnpscmRvcWhaZWtsc1ZCbEllSFE1VGtRWVhBY05oRTh3YXBlNFRNZjJRdE5nYTl5M01QUS1ZdGt4d0RkZ1JqVm1pTlhvWEIyaXc0Z3U1VHZRaFpUSURNQ2plVEp0NzB1ek1XVkZNQUQ2WGR2TU9pbXliRFJIeTR1ZEI4aTkzcXY2LTlfOC1NS0N1SlpUUmdxemNNOXVRRTZObU1CZ2NRUHlnYXRTRksxbzJUNVpyWHU5aUNmWllfd3dTUkE?oc=5"
     },
     {
       "Hash_ID": "0736bf2b04a160d830a404116efff942",
