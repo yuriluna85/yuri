@@ -1,6 +1,6 @@
 {
-  "ultima_atualizacao": "2026-12-28T19:57:58.314427+00:00",
-  "total_mencoes": 344,
+  "ultima_atualizacao": "2026-12-29T17:08:59.746592+00:00",
+  "total_mencoes": 346,
   "mencoes": [
     {
       "Hash_ID": "a586031aa55c085381b86c7097143550",
@@ -531,6 +531,26 @@
       "Portal": "jusbrasil.com.br",
       "Titulo": "Menção identificada na busca web",
       "Link": "https://www.jusbrasil.com.br/diarios/71391259/dou-secao-2-05-06-2014-pg-19"
+    },
+    {
+      "Hash_ID": "d1d6f0d9a8e5e6dd5bca43d599c47699",
+      "Data_Coleta": "2026-12-29 17:08:55",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Flamengo retoma interesse em Alex Luna e disputa contratação com gigante europeu - TV Foco",
+      "Link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZU9zTGhKcGlMRVE2UVZjaU5VbkkyTmxKb1JLdW1aRUp5OE90Y3dyUlFrXzNMU2hsNHR5NkRLc0pnUVdfMmNlaGNPVGhsbEdRYlo2UXhkOUt6U0lzeTBoSWNQTVpQNUE3dTlJR1JXN3ZFR0hjXzV2dUtKQnpDNFFMNHBROVNjbGVBUi1Pb3VaaDc0MU1MVW9QRkM2TEFWanZjN2xyanAzQkZoV2vSAbABQVVfeXFMT2E4azc3MDBCcHdPU1U0OXBxZEZEemdoNFNaSW1uRzk2cGZjTGt1Y2tBanBSdXo2VW9IandRelZVdElHT1dvQnZkMEh4aUpFbk16ZFNTeTB5eDI5WUluZnhYUVdobkNpeklUSGdGUzQ3SFk0OEhfLVA2RWF4NFVaZXRPN3o3UFY2b0lWNF96dGJ6VE5acVhrRTJSYnE3WnFvV2ZFcS1LOThsd0oyM25hVF8?oc=5"
+    },
+    {
+      "Hash_ID": "7bcafce8970e2113b603d8b3fb4bdb6f",
+      "Data_Coleta": "2026-12-29 17:08:55",
+      "Ano": "2026",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Namorado de influenciadora é morto a tiros; ela revela gravidez - Portal 96FM",
+      "Link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX25fSVdpY053WEMwMGd1N0FXOUFUWHBtRDdnYXh0VzNxVkN0QlppQ2dSY3VkbzUzQ2tIZVBIcDNFemZNX1BLOWJjdDNyQnIzcXNDN3RnR3NXTFAwX2RCZ3hHaXYwLW1kR3duQjZiLTlURmRKMUlhdUxWQ3ltUlJLcmo4S0c4Y0pEd1k3ZXBpYXFIWUl5RUE?oc=5"
     },
     {
       "Hash_ID": "38e8379fa34e7101acb04281ef7567fc",
