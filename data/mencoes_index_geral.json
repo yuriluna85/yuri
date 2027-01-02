@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2027-01-01T17:16:59.247609+00:00",
+  "ultima_atualizacao": "2027-01-02T16:10:33.400508+00:00",
   "total_mencoes": 348,
   "mencoes": [
     {
@@ -31,16 +31,6 @@
       "Portal": "news.google.com",
       "Titulo": "Sempre alegre e sorridente, Yuri deixa recado de gratidão à vida - Primeira Página",
       "Link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUFYTzRnSklvR2Q2QXZZdmd3emxrV0MyUXplamNjdUJFcjN3d1YzMGVFLXl4dkQtbUk0di1NSHd1UTFVZGpuTVllOGp0aHBoQjhrMTRzS0I3WndfVFRtTnpxNmg5c01qX2JMRWJGdnZGeGg5QTM2YnVjUmItZEwxNk5Mb3pXY3hhQ1pxUk5VQTNFZ2dpVXRIRkt6NzJVbm1BZHBmaEFtbnZ6QVc0?oc=5"
-    },
-    {
-      "Hash_ID": "c66fd97cb11cd51302a7fab51945a353",
-      "Data_Coleta": "Wed, 05 Dec 2018 08:00:00 GMT",
-      "Ano": "2018",
-      "Pessoa": "Yuri Almeida",
-      "Fonte": "Google News RSS",
-      "Portal": "news.google.com",
-      "Titulo": "Polícia apreende 130 kg de maconha dentro de guarda-roupas, em João Pessoa - G1",
-      "Link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQXzgxZjdjZEdXNEdDak9WVXJaOW1rVk1qV1NXem5HYXZyN2pfUk9SRXVtT0loNjBEWTJYZU9HYm9PeVE1SU4xMHJtUENQWWpTdmdRVDJod2lQMEoyR1J2VU12LWxDV0RPWGE5Ny1qWTg2aXowaGNnei15b3lwTlhUM1hxUDFZX29ERU1ZaVlwdW9jbWs0c2kyb0N1WGZFTnNzM2hWUjdONGlrbVVQUFZPVGxjN21yS1p5SDZwdmM3bm14M2VlYjdxdjJn0gHYAUFVX3lxTE9DTWswam10ejFPdm1uZmN5ZTZ3UGVXWkpWSjcxRkRNd1VBdnJGSnJDQi0xdUlKRFNISGlqX3FYcHNzOUJEdms1MEJfQ0FJZmxrZVVwTm9nM1BfZlBrMFlEZXA0MlRKY3EwZUVvclA0LU1TSUtLTmVhVkplVkMyNkxjdEItN3EwNGxIalN5Wk41STEzMnF0bnpVZzVuRFlSZlVwN3dOZ3BmOFJWeFR1dEh3dmdLRVlOemZfYzBnRElQaGY2cHhnUnUxa3NIc1J6eXNDZ3QxWk9OVw?oc=5"
     },
     {
       "Hash_ID": "a08dd9b5a63b0b95739807d9cf72006f",
@@ -441,6 +431,26 @@
       "Portal": "jusbrasil.com.br",
       "Titulo": "Menção identificada na busca web",
       "Link": "https://www.jusbrasil.com.br/diarios/71391259/dou-secao-2-05-06-2014-pg-19"
+    },
+    {
+      "Hash_ID": "59af3117ac0c4e19b8acfc999acc8118",
+      "Data_Coleta": "2027-01-02 16:10:33",
+      "Ano": "2027",
+      "Pessoa": "Rodrigo Neves",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Rodrigo Neves passa presidência da Mercocidades para Canelones - O Dia",
+      "Link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMXdUdldHMFQzZFVULU56T2VpWl9aUUVpS256MnpVbUV1WVVUZEpHWkN5RHY1WUwzQ05rN0tyTUpKSXFVUGxWMG5rNVJGRDY5VjRCRUM2RTlmOHpUVUE4Q1NkUHRGbl9CYUFwLVdYUi1yZ3kycDhvdHFhQ1c5UU1IQ1hKRUlsQVdqdS1aQTRsZUVJRXlqU1Vvd1BIbjBZdEtFWHJDMS1TYlY1S3pkcWhyRHhha1LSAboBQVVfeXFMUGZqTGRCZlptOXphZjloWnVRNUlyVl9UM2NDQjZQSC0yZE53U2tua0pTX2JCdmQwdnZhYV9Oc0E3QmJJc3ZocjQ5bmFyRUlObHhBa0tXZ1BRVWhkNTdsb3RuWkFWdUVhc201NTdpbDUxZWhRSWluNUZTWFV6eHNoT0p5c2F6blNtSEdLRERtci1QWTNncHV6RnpVS1dOUFdlN0hRU1JBS0pzU1o4cEQzTG9lUXNrZmJvblhn?oc=5"
+    },
+    {
+      "Hash_ID": "c66fd97cb11cd51302a7fab51945a353",
+      "Data_Coleta": "2027-01-02 16:10:29",
+      "Ano": "2027",
+      "Pessoa": "Yuri Almeida",
+      "Fonte": "Google News RSS",
+      "Portal": "news.google.com",
+      "Titulo": "Polícia apreende 130 kg de maconha dentro de guarda-roupas, em João Pessoa - G1",
+      "Link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQXzgxZjdjZEdXNEdDak9WVXJaOW1rVk1qV1NXem5HYXZyN2pfUk9SRXVtT0loNjBEWTJYZU9HYm9PeVE1SU4xMHJtUENQWWpTdmdRVDJod2lQMEoyR1J2VU12LWxDV0RPWGE5Ny1qWTg2aXowaGNnei15b3lwTlhUM1hxUDFZX29ERU1ZaVlwdW9jbWs0c2kyb0N1WGZFTnNzM2hWUjdONGlrbVVQUFZPVGxjN21yS1p5SDZwdmM3bm14M2VlYjdxdjJn0gHYAUFVX3lxTE9DTWswam10ejFPdm1uZmN5ZTZ3UGVXWkpWSjcxRkRNd1VBdnJGSnJDQi0xdUlKRFNISGlqX3FYcHNzOUJEdms1MEJfQ0FJZmxrZVVwTm9nM1BfZlBrMFlEZXA0MlRKY3EwZUVvclA0LU1TSUtLTmVhVkplVkMyNkxjdEItN3EwNGxIalN5Wk41STEzMnF0bnpVZzVuRFlSZlVwN3dOZ3BmOFJWeFR1dEh3dmdLRVlOemZfYzBnRElQaGY2cHhnUnUxa3NIc1J6eXNDZ3QxWk9OVw?oc=5"
     },
     {
       "Hash_ID": "927835c4af8ec9242361d9a914dd0b17",
@@ -1221,16 +1231,6 @@
       "Portal": "news.google.com",
       "Titulo": "Stéfano Yuri - Transfermarkt",
       "Link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXWGVFX3lCblIxZDNBZTBmdHo3Uk81Y3ViZC1RTTNGZEx4a1lTSHlLa2U0OWV0UzB2NDBMclduUGo4bm5jRnFtbEVZb19QVkFOaFQzenFCWXRDX0RvWVdYWmlDc09mamRlbTg1cWttYUk?oc=5"
-    },
-    {
-      "Hash_ID": "59af3117ac0c4e19b8acfc999acc8118",
-      "Data_Coleta": "2026-12-06 17:48:34",
-      "Ano": "2026",
-      "Pessoa": "Rodrigo Neves",
-      "Fonte": "Google News RSS",
-      "Portal": "news.google.com",
-      "Titulo": "Rodrigo Neves passa presidência da Mercocidades para Canelones - O Dia",
-      "Link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMXdUdldHMFQzZFVULU56T2VpWl9aUUVpS256MnpVbUV1WVVUZEpHWkN5RHY1WUwzQ05rN0tyTUpKSXFVUGxWMG5rNVJGRDY5VjRCRUM2RTlmOHpUVUE4Q1NkUHRGbl9CYUFwLVdYUi1yZ3kycDhvdHFhQ1c5UU1IQ1hKRUlsQVdqdS1aQTRsZUVJRXlqU1Vvd1BIbjBZdEtFWHJDMS1TYlY1S3pkcWhyRHhha1LSAboBQVVfeXFMUGZqTGRCZlptOXphZjloWnVRNUlyVl9UM2NDQjZQSC0yZE53U2tua0pTX2JCdmQwdnZhYV9Oc0E3QmJJc3ZocjQ5bmFyRUlObHhBa0tXZ1BRVWhkNTdsb3RuWkFWdUVhc201NTdpbDUxZWhRSWluNUZTWFV6eHNoT0p5c2F6blNtSEdLRERtci1QWTNncHV6RnpVS1dOUFdlN0hRU1JBS0pzU1o4cEQzTG9lUXNrZmJvblhn?oc=5"
     },
     {
       "Hash_ID": "65599894f6eef3d323c231f268b2b0b3",
